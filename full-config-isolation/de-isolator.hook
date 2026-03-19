@@ -1,0 +1,12 @@
+[Trigger]
+Type = Path
+Operation = Install
+Operation = Upgrade
+Operation = Remove
+Target = usr/share/wayland-sessions/*.desktop
+Target = usr/share/xsessions/*.desktop
+
+[Action]
+Description = Regenerating isolated DE session files...
+When = PostTransaction
+Exec = /usr/local/bin/de-isolator-generate
